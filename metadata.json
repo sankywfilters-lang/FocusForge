@@ -1,0 +1,6 @@
+{
+  "name": "FocusForge",
+  "description": "A digital wellbeing and deep focus Android app with Pomodoro timer, real-time usage tracking, optional app blocking, task & goal management, and productivity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

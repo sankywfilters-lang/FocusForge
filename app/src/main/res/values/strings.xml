@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FocusForge</string>
+    <string name="accessibility_service_description">FocusForge App Blocker monitors the active app only when you explicitly enable app blocking, redirecting you back to your focus session when a selected distracting app is opened.</string>
+    <string name="timer_notification_channel_name">Focus Timer</string>
+    <string name="timer_notification_channel_desc">Shows ongoing focus countdowns and session completion alerts.</string>
+    <string name="timer_alert_channel_name">Session Alerts</string>
+    <string name="timer_alert_channel_desc">Notifies you when a focus or break session finishes.</string>
+</resources>
